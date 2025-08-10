@@ -27,3 +27,14 @@
 		$D:\CODING\workshops\git>
 	
 --> git commit
+		$D:\CODING\workshops\git>git commit -m "First version of running notes."		
+		[master (root-commit) 4eaae10] First version of running notes.
+		 1 file changed, 29 insertions(+)
+		 create mode 100644 running_notes.txt		
+		 
+--> git log
+		$D:\CODING\workshops\git>git log
+		$commit 4eaae10a4a1808649eba3c9b9ec57294e0ccc6bb (HEAD -> master)
+		$Author: Peeyush Sahu <jabalpursahu@gmail.com>
+		$Date:   Sun Aug 10 11:48:08 2025 +0530
+		$	First version of running notes.
