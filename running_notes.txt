@@ -1,0 +1,29 @@
+--> git version check
+	--> $C:\Users\Admin>git -v
+	--> $git version 2.50.1.windows.1
+
+	--> $C:\Users\Admin>git --version
+	--> $git version 2.50.1.windows.1
+
+--> How git works
+	--> 1.Working directory (Local working area)
+		--> git will not observe your code as we are still working.
+			--> move to staging area
+				--> git add
+	--> 2.Staging area (Local repository)
+		--> Observe code, compare code, understand changes.
+			--> Move to repository
+				--> git commit
+	--> 3.Repository (Repository on server)
+		--> make new versions.
+		
+--> $git init (first time for intialization)
+		$D:\CODING\workshops\git>git init
+		$Initialized empty Git repository in D:/CODING/workshops/git/.git/
+		$D:\CODING\workshops\git>
+		
+--> git add <file/folder> (To add files in local repository)	
+		$D:\CODING\workshops\git>git add running_notes.txt
+		$D:\CODING\workshops\git>
+	
+--> git commit
